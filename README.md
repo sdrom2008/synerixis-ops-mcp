@@ -1,5 +1,21 @@
 # Synerixis Ops MCP
 
+**Synerixis Customer Support · 跨境电商智能客服** 的外部助手连接器（默认远程 HTTPS MCP）
+
+**Synerixis Customer Support (Synerixis 智能客服)** is a customer support workspace for cross-border e-commerce sellers. Buyer messages from connected stores and channels arrive in one inbox, with the order and tracking beside the conversation. Once enabled, AI can reply to buyers automatically within the scenarios the merchant has authorized; complex questions and messages outside working hours get a polite note that a team member will follow up.
+
+Synerixis 智能客服是面向跨境电商卖家的客服工作台。已连接店铺和渠道的买家消息汇入同一个收件箱，会话旁显示订单和物流。商家开启后，AI 能在授权场景里自动回复买家；复杂问题和非工作时间的消息，会礼貌告知买家将由专人跟进。
+
+Full product introduction, in English and Chinese: **[CUSTOMER-SUPPORT.md](./CUSTOMER-SUPPORT.md)**. Official site: [https://www.synerixis.com](https://www.synerixis.com) · [Pricing](https://www.synerixis.com/pricing/) · [Shopify App Store](https://apps.shopify.com/synerixis)
+
+This repository is the connector. It lets an external assistant such as Grok Bot, Cursor or Claude Desktop work in the merchant's Synerixis inbox. The rest of this README covers installing and using it.
+
+本仓库是连接器，让 Grok Bot、Cursor、Claude Desktop 等外部助手进入商家的 Synerixis 收件箱。下面是安装和使用说明。
+
+---
+
+## The connector / 连接器
+
 **跨境电商 · 智能客服工作台**（默认远程 HTTPS MCP）
 
 Lightweight MCP shell for Synerixis merchant inbox ops.  
@@ -29,7 +45,7 @@ Docs for Grok / Cursor skills: [PRODUCT.md](./PRODUCT.md), [USAGE.md](./USAGE.md
 - Not the Synerixis main product repo
 - No local DB / Redis / queue
 - No marketplace plugin install (Directory listing is separate)
-- No autosend, refunds, logistics writes, or secrets. The API returns 403 for those routes.
+- No autosend, refunds, logistics writes, or secrets. The API returns 403 for those routes. This limit is on the connector: an outside assistant cannot switch on automatic sending. It does not describe Synerixis AI itself, which can reply to buyers automatically within the scenarios the merchant authorized.
 
 ### Who this is for (beta)
 
@@ -152,7 +168,7 @@ MIT
 见上方 English。复制 [`.mcp.stdio.json`](./.mcp.stdio.json) 后，把 `sxk_xxxxxxxx` 换成真实 Key。`${SYNERIXIS_OPS_MCP_API_KEY}` 只在插件 `mcp.json` 里展开。环境变量只用 `SYNERIXIS_OPS_MCP_API_KEY`（`sxk_` 开头）。
 
 ### 硬禁
-API 对这些路径返回 403：自动发送、退款、物流写入、读取密钥。
+API 对这些路径返回 403：自动发送、退款、物流写入、读取密钥。这是对连接器的限制，外部助手不能打开自动发送。它说的不是 Synerixis 的 AI 本身：在商家授权的场景里，AI 能自动回复买家。
 
 ### 鉴权
 见 [AUTH.md](./AUTH.md)。

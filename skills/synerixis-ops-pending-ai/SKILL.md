@@ -23,7 +23,7 @@ Synerixis may draft AI replies that wait for merchant confirm. Customer-facing w
 - Host must approve destructive calls; this client never fills `confirm`.
 - Never promise refunds, cancellations, logistics changes, or delivery dates unless the merchant authorized that exact reply text.
 - Off-hours: if AI cannot resolve, say a human will follow up — do not invent outcomes.
-- No autosend path exists; do not invent one.
+- This connector has no tool that sends without host approval; do not invent one. Synerixis AI itself can reply to buyers automatically within the scenarios the merchant authorized.
 
 ## Related
 
