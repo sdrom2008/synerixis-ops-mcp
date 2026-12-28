@@ -50,6 +50,8 @@ Online stores can show a Synerixis chat button (Synerixis Chat). A buyer sends a
 | Shoplazza (店匠) | The Synerixis app is on the Shoplazza App Market. Installing it is free. |
 | WooCommerce | Download Synerixis Storefront Chat 0.2.2 from the [official site](https://www.synerixis.com/integrations/woocommerce/). It is not on the official WooCommerce marketplace yet. |
 | WhatsApp | Connect the number with Facebook / Meta authorization. |
+| Instagram | Authorize an Instagram professional account and attach it to an existing shop. Only direct messages are received. |
+| Messenger | Authorize a Facebook Page and attach it to an existing shop. Only direct messages are received. |
 | Amazon | Authorize order lookup to see Amazon orders. Buyer messages reach the inbox by forwarding the support email. Messages inside Amazon's own buyer-seller messaging are not read directly. |
 | Support email | Verify the From address, forward mail to the address Synerixis gives you, and reply from the same mailbox. |
 
@@ -95,7 +97,7 @@ The buyer is told politely that the message was received and that a team member 
 No. It does not promise refunds, cancellations, shipping changes or delivery dates on its own. The merchant confirms refunds.
 
 **Which stores can be connected?**
-Shopify, Shoplazza and WooCommerce. WhatsApp, Amazon order lookup with email forwarding, and a support email address can be connected as well. Plugins for Odoo, Bagisto, Magento, nopCommerce and ERPNext are in public repositories.
+Shopify, Shoplazza and WooCommerce. WhatsApp, Instagram, Messenger, Amazon order lookup with email forwarding, and a support email address can be connected as well. Plugins for Odoo, Bagisto, Magento, nopCommerce and ERPNext are in public repositories.
 
 **What does it cost?**
 Free is $0. Starter is $39 a month, Pro is $129 a month. For Enterprise, write to support@synerixis.com.
@@ -158,6 +160,8 @@ AI 根据当前会话和订单信息生成回复。它不会自己承诺退款�
 | 店匠 / Shoplazza | Synerixis 应用在店匠应用市场，安装免费。 |
 | WooCommerce | 从[官网](https://www.synerixis.com/integrations/woocommerce/)下载 Synerixis 店面聊天 0.2.2。该插件尚未在 WooCommerce 官方市场上架。 |
 | WhatsApp | 用 Facebook / Meta 授权绑定号码。 |
+| Instagram | 使用 Instagram 专业号授权，挂到已有店铺，只接收私信。 |
+| Messenger | 使用 Facebook 主页授权，挂到已有店铺，只接收私信。 |
 | Amazon | 授权查单后能看到 Amazon 订单。买家消息通过转发客服邮箱进入收件箱，Amazon 站内的买家消息不会被直接读取。 |
 | 客服邮箱 | 验证发信邮箱，将邮件转发到 Synerixis 提供的地址，回复也从该邮箱发出。 |
 
@@ -203,7 +207,7 @@ AI 根据当前会话和订单信息生成回复。它不会自己承诺退款�
 不会。它不会自己承诺退款、取消订单、改物流或到货日期。退款由商家确认。
 
 **能接哪些店铺？**
-Shopify、店匠、WooCommerce。WhatsApp、Amazon 查单与邮件转发、客服邮箱也可以接入。Odoo、Bagisto、Magento、nopCommerce、ERPNext 的插件在公开仓库里。
+Shopify、店匠、WooCommerce。WhatsApp、Instagram、Messenger、Amazon 查单与邮件转发、客服邮箱也可以接入。Odoo、Bagisto、Magento、nopCommerce、ERPNext 的插件在公开仓库里。
 
 **多少钱？**
 Free 是 $0，Starter 每月 $39，Pro 每月 $129。Enterprise 请联系 support@synerixis.com。
